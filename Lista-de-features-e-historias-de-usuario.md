@@ -8,9 +8,9 @@
 
 * Yo como cliente quiero poder visualizar texto alrededor de la palabra o frase buscada.
 
-* Yo como cliente quiero que se puedan ordenar los resultados de la búsqueda.
-
 * Yo como cliente quiero tener la posibilidad de poder abrir el documento en la posición en donde aparecen las ocurrencias de la búsqueda.
+
+* Yo como cliente quiero que se puedan ordenar los resultados de la búsqueda.
 
 * Yo como cliente quiero poder agregar documentos a la biblioteca.
 
@@ -27,16 +27,12 @@
 
 ## Búsqueda de texto
 
-2, 3, 4
+2, 3, 4, 5
 
-## Simulación del circuito
+## Filtro de búsquedas
 
-6, 7
+6
 
-## Guardado
+## Interacción con biblioteca
 
-8, 9
-
-## Ejecución funcional
-
-10
+7, 8
