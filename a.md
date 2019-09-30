@@ -1,23 +1,22 @@
 # Historias de usuario
 
-* Yo como cliente quiero poder interactuar con una interfaz de usuario para hacer un circuito lógico.
+* Yo como cliente quiero poder interactuar con una interfaz de usuario para hacer búsquedas de texto.
 
-* Yo como cliente quiero que las imágenes de los conectores se agrupen en un costado de la ventana para tenerlas más ordenadas.
+* Yo como cliente quiero poder buscar texto en documentos con formato .txt, .pdf y .docx.
 
-* Yo como cliente quiero que se puedan arrastrar las imágenes de la paleta de componentes y colocarlas en la ventana.
+* Yo como cliente quiero poder buscar palabras o frases completas.
 
-* Yo como cliente quiero poder conectar los componentes entre sí.
+* Yo como cliente quiero poder visualizar texto alrededor de la palabra o frase buscada.
 
-* Yo como cliente quiero poder numerar las entradas y salidas de los componentes en la ventana.
+* Yo como cliente quiero que se puedan ordenar los resultados de la búsqueda.
 
-* Yo como cliente quiero poder simular el circuito creado.
+* Yo como cliente quiero tener la posibilidad de poder abrir el documento en la posición en donde aparecen las ocurrencias de la búsqueda.
 
-* Yo como cliente quiero poder visualizar la tabla de verdad generada a partir del circuito creado.
+* Yo como cliente quiero poder agregar documentos a la biblioteca.
 
-* Yo como cliente quiero tener la posibilidad guardar el circuito creado.
+* Yo como cliente quiero poder modificar y eliminar documentos de la biblioteca.
 
-* Yo como cliente quiero poder visualizarlos los datos guardados en la paleta de componentes.
-* Yo como cliente quiero que la aplicación se ejecute sin generar algún fallo para no perder los datos creados.
+
 
 
 # Features
@@ -26,9 +25,9 @@
 
 1
 
-## Manejo de componentes lógicos
+## Búsqueda de texto
 
-2, 3, 4, 5
+2, 3, 4
 
 ## Simulación del circuito
 
