@@ -34,10 +34,10 @@
 
 6, 7
 
-# Guardado
+## Guardado
 
 8, 9
 
-# Ejecución funcional
+## Ejecución funcional
 
 10
